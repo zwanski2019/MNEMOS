@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1073" height="558" viewBox="0 0 1073 558" role="img" aria-label="MNEMOS scanner on the offline sandbox">
+<style>text{font-family:"DejaVu Sans Mono","SFMono-Regular",Menlo,Consolas,monospace;font-size:14px;white-space:pre}.c{fill:#e6edf3}.p{fill:#3fb950}.t{fill:#8b949e;font-size:12px}</style>
+<rect width="1073" height="558" rx="8" fill="#0d1117" stroke="#30363d"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f56"/><circle cx="40" cy="18" r="6" fill="#ffbd2e"/><circle cx="60" cy="18" r="6" fill="#27c93f"/>
+<text x="536.5" y="22" text-anchor="middle" class="t">MNEMOS scanner on the offline sandbox</text>
+<text x="20" y="50" class="p" xml:space="preserve">$ .venv/bin/python examples/offline_scan.py</text>
+<text x="20" y="69" class="c" xml:space="preserve">estate: sandbox.mnemos.test (offline fixture)</text>
+<text x="20" y="88" class="c" xml:space="preserve"></text>
+<text x="20" y="107" class="c" xml:space="preserve">pass 1: 8 observations</text>
+<text x="20" y="126" class="c" xml:space="preserve">  medium   secret    cdn.sandbox.mnemos.test      Stripe publishable live key in client bundle</text>
+<text x="20" y="145" class="c" xml:space="preserve">  info     subdomain cdn.sandbox.mnemos.test      Referenced host cdn.vendor-analytics.test</text>
+<text x="20" y="164" class="c" xml:space="preserve">  medium   secret    www.sandbox.mnemos.test      Stripe publishable live key in client bundle</text>
+<text x="20" y="183" class="c" xml:space="preserve">  info     subdomain www.sandbox.mnemos.test      Referenced host api.sandbox.mnemos.test</text>
+<text x="20" y="202" class="c" xml:space="preserve">  medium   exposure  api.sandbox.mnemos.test      Unauthenticated API path /v2/users/{id}</text>
+<text x="20" y="221" class="c" xml:space="preserve">  high     exposure  api.sandbox.mnemos.test      Unauthenticated API path /v2/admin/export</text>
+<text x="20" y="240" class="c" xml:space="preserve">  medium   endpoint  api.sandbox.mnemos.test      Admin endpoint referenced from client: /v2/admin/export</text>
+<text x="20" y="259" class="c" xml:space="preserve">  medium   exposure  legacy.sandbox.mnemos.test   Apache mod_status exposed</text>
+<text x="20" y="278" class="c" xml:space="preserve"></text>
+<text x="20" y="297" class="c" xml:space="preserve">pass 2: 12 observations</text>
+<text x="20" y="316" class="c" xml:space="preserve">  medium   secret    cdn.sandbox.mnemos.test      Stripe publishable live key in client bundle  (seen in pass 1)</text>
+<text x="20" y="335" class="c" xml:space="preserve">  info     subdomain cdn.sandbox.mnemos.test      Referenced host cdn.vendor-analytics.test  (seen in pass 1)</text>
+<text x="20" y="354" class="c" xml:space="preserve">  medium   secret    www.sandbox.mnemos.test      Stripe publishable live key in client bundle  (seen in pass 1)</text>
+<text x="20" y="373" class="c" xml:space="preserve">  info     subdomain www.sandbox.mnemos.test      Referenced host api.sandbox.mnemos.test  (seen in pass 1)</text>
+<text x="20" y="392" class="c" xml:space="preserve">  medium   exposure  api.sandbox.mnemos.test      Unauthenticated API path /v2/users/{id}  (seen in pass 1)</text>
+<text x="20" y="411" class="c" xml:space="preserve">  high     exposure  api.sandbox.mnemos.test      Unauthenticated API path /v2/admin/export  (seen in pass 1)</text>
+<text x="20" y="430" class="c" xml:space="preserve">  medium   endpoint  api.sandbox.mnemos.test      Admin endpoint referenced from client: /v2/admin/export  (seen in pass 1)</text>
+<text x="20" y="449" class="c" xml:space="preserve">  medium   exposure  legacy.sandbox.mnemos.test   Apache mod_status exposed  (seen in pass 1)</text>
+<text x="20" y="468" class="c" xml:space="preserve">  low      secret    beta.sandbox.mnemos.test     Sentry DSN in client bundle</text>
+<text x="20" y="487" class="c" xml:space="preserve">  info     subdomain beta.sandbox.mnemos.test     Referenced host api.sandbox.mnemos.test</text>
+<text x="20" y="506" class="c" xml:space="preserve">  info     subdomain beta.sandbox.mnemos.test     Referenced host metrics.internal.sandbox.mnemos.test</text>
+<text x="20" y="525" class="c" xml:space="preserve">  info     subdomain beta.sandbox.mnemos.test     Referenced host o1.ingest.sentry.io</text>
+</svg>

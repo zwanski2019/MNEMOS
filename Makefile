@@ -28,7 +28,7 @@ install:
 	pnpm install
 	uv venv .venv
 	$(PIP) -e packages/memory -e packages/recon -e apps/gateway
-	$(PIP) pytest
+	$(PIP) pytest httpx
 
 dev:
 	pnpm dev
