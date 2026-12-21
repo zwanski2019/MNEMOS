@@ -7,7 +7,6 @@
 [![CockroachDB vector index](https://img.shields.io/badge/CockroachDB-vector_index-6933FF.svg)](packages/memory/migrations)
 [![AWS Bedrock + S3](https://img.shields.io/badge/AWS-Bedrock_%2B_S3-FF9900.svg)](#aws-services-used)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-black.svg)](apps/web)
-[![CI](https://github.com/zwanski2019/MNEMOS/actions/workflows/ci.yml/badge.svg)](https://github.com/zwanski2019/MNEMOS/actions/workflows/ci.yml)
 [![Last commit](https://img.shields.io/github/last-commit/zwanski2019/MNEMOS)](https://github.com/zwanski2019/MNEMOS/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/zwanski2019/MNEMOS?style=social)](https://github.com/zwanski2019/MNEMOS/stargazers)
 
